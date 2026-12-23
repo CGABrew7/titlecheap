@@ -223,7 +223,7 @@
           },
           {
             value: 600,
-            clue: "Saul was approaching this city when a light from heaven flashed around him and he heard the Lord speak.",
+            clue: "Saul was approaching this city when a light from heaven flashed around him, and he heard the Lord speak.",
             answer: "Where is Damascus?",
             reference: "Acts 9:3",
             note: "Saul fell to the ground and heard a voice saying, \"Saul, Saul, why are you persecuting me?\""

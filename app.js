@@ -303,7 +303,7 @@
     state.final.eligible = eligible;
     state.final.wagers = {};
     state.final.results = {};
-    state.final.practice = state.mode === "solo" && eligible.length === 0;
+    state.final.practice = eligible.length === 0;
     ui.practiceFinal = state.final.practice;
     ui.finalWagers = {};
     ui.overlay = "finalCategory";
@@ -758,7 +758,7 @@
     var html = '<div class="overlay"><div class="modal-card"><p class="modal-kicker">Final Jeopardy Wagers</p>';
     html += "<p class=\"clue-text\">" + escapeHtml(QUESTIONS.final.category) + "</p>";
     if (state.final.practice) {
-      html += '<p class="help-text">Your score is $0 or below, so Final Jeopardy is practice play. You can still hear the clue and see the answer.</p>';
+      html += '<p class="help-text">No player has a score above $0, so Final Jeopardy is practice play. You can still read the clue and see the answer.</p>';
       html += '<div class="modal-actions"><button class="btn btn-gold" data-action="start-practice-final">Play Practice Final</button>';
       html += '<button class="btn" data-action="skip-to-winner">Skip to Scoreboard</button></div>';
     } else {
