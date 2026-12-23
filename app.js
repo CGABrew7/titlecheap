@@ -1,8 +1,9 @@
 (function () {
   "use strict";
 
-  var SAVE_KEY = "bibleJeopardy.save.v1";
+  var SAVE_KEY = "bibleJeopardy.save.v2";
   var SOUND_KEY = "bibleJeopardy.sound.v1";
+  var SCHEMA_VERSION = 2;
   var QUESTIONS = window.BIBLE_JEOPARDY_QUESTIONS;
   var ROUND1_VALUES = [200, 400, 600, 800, 1000];
   var ROUND2_VALUES = [400, 800, 1200, 1600, 2000];
@@ -116,6 +117,7 @@
       if (!raw) return null;
       var data = JSON.parse(raw);
       if (!data || !data.started) return null;
+      if (data.schemaVersion !== SCHEMA_VERSION) return null;
       return data;
     } catch (err) {
       return null;
@@ -199,6 +201,7 @@
     var board1 = buildBoard(1);
     var board2 = buildBoard(2);
     state = {
+      schemaVersion: SCHEMA_VERSION,
       started: true,
       finished: false,
       mode: mode,
