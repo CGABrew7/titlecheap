@@ -1,498 +1,498 @@
-/* Original Bible Jeopardy clue bank. 61 clues: 30 Round 1, 30 Round 2, 1 Final. */
+/* Bible Jeopardy v2 clue bank. 61 clues: 30 Round 1, 30 Round 2, 1 Final. */
 (function (root) {
   "use strict";
 
   var QUESTIONS = {
     round1: [
       {
-        name: "In the Beginning",
+        name: "Minor Prophets",
         clues: [
           {
             value: 200,
-            clue: "On the first day of creation, God said, \"Let there be\" this, and there was.",
-            answer: "What is light?",
-            reference: "Genesis 1:3",
-            note: "God separated the light from the darkness and called the light Day."
+            clue: "This prophet told Amaziah that he was no prophet, and he said he was a herdsman and a gatherer of sycamore fruit.",
+            answer: "Who is Amos?",
+            reference: "Amos 7:14",
+            note: "Amos 1:1 says he was among the herdsmen of Tekoa, and he spoke concerning Israel in the days of Uzziah."
           },
           {
             value: 400,
-            clue: "God formed the first man from the dust of the ground and breathed into his nostrils the breath of life.",
-            answer: "Who is Adam?",
-            reference: "Genesis 2:7",
-            note: "The man became a living creature after the Lord God formed him from dust."
+            clue: "This prophet said that out of Bethlehem Ephrathah would come one who is to be ruler in Israel, whose goings forth are from of old.",
+            answer: "Who is Micah?",
+            reference: "Micah 5:2",
+            note: "The verse looks to a ruler from Bethlehem whose origin is from everlasting."
           },
           {
             value: 600,
-            clue: "God set this in the cloud as the sign of His covenant never again to destroy all flesh by floodwaters.",
-            answer: "What is the rainbow?",
-            reference: "Genesis 9:13",
-            note: "The bow in the cloud would remind God of the everlasting covenant with every living creature."
+            clue: "This prophet wrote that the just shall live by his faith, while the soul of the proud is not upright.",
+            answer: "Who is Habakkuk?",
+            reference: "Habakkuk 2:4",
+            note: "The verse contrasts a lifted-up soul with the life of the just."
           },
           {
             value: 800,
-            clue: "God tested Abraham by commanding him to offer this son as a burnt offering on a mountain in Moriah.",
-            answer: "Who is Isaac?",
-            reference: "Genesis 22:2",
-            note: "The Lord provided a ram caught in a thicket so Isaac was not harmed."
+            clue: "In the second year of Darius, this prophet told the people to go up to the mountain, bring wood, and build the house.",
+            answer: "Who is Haggai?",
+            reference: "Haggai 1:8",
+            note: "Haggai 1:1 names the prophet in the second year of Darius the king."
           },
           {
             value: 1000,
-            clue: "After wrestling until daybreak, Jacob was told he would no longer be called Jacob, but this new name.",
-            answer: "What is Israel?",
-            reference: "Genesis 32:28",
-            note: "The name was given because Jacob had striven with God and with men and had prevailed."
+            clue: "This prophet recorded the Lord's command to bring all the tithes into the storehouse, so that there may be food in His house.",
+            answer: "Who is Malachi?",
+            reference: "Malachi 3:10",
+            note: "The Lord said to prove Him and see whether He would open the windows of heaven."
           }
         ]
       },
       {
-        name: "Exodus and Law",
+        name: "The Judges",
         clues: [
           {
             value: 200,
-            clue: "The angel of the Lord appeared to Moses in a flame of fire from the midst of this plant that was not consumed.",
-            answer: "What is a bush?",
-            reference: "Exodus 3:2",
-            note: "Moses turned aside to see why the bush burned yet was not burned up."
+            clue: "The angel of the Lord sat under an oak in Ophrah, and this son of Joash was threshing wheat by the winepress to hide it from the Midianites.",
+            answer: "Who is Gideon?",
+            reference: "Judges 6:11",
+            note: "The oak belonged to Joash the Abiezrite, and Gideon was hiding the wheat from Midian."
           },
           {
             value: 400,
-            clue: "Moses stretched out his hand, and the Lord drove back this sea so Israel crossed on dry ground.",
-            answer: "What is the Red Sea?",
-            reference: "Exodus 14:21",
-            note: "The waters were divided, and the people of Israel went into the sea on dry ground."
+            clue: "Deborah called this son of Abinoam out of Kedesh-naphtali, and she told him to take ten thousand men toward Mount Tabor.",
+            answer: "Who is Barak?",
+            reference: "Judges 4:6",
+            note: "The men were to come from Naphtali and Zebulun, and the Lord would draw Sisera to the river Kishon."
           },
           {
             value: 600,
-            clue: "On Mount Sinai the Lord gave Moses two tablets of the testimony, stone tablets written with the finger of God, containing these commands.",
-            answer: "What are the Ten Commandments?",
-            reference: "Exodus 31:18",
-            note: "The tablets were the testimony the Lord gave Moses when He finished speaking on Sinai."
+            clue: "This Gileadite vowed a vow to the Lord before fighting the Ammonites, and he promised that whatever came out of his house to meet him would be offered up.",
+            answer: "Who is Jephthah?",
+            reference: "Judges 11:30",
+            note: "Judges 11:31 records the vow that whatever came out to meet him would be the Lord's."
           },
           {
             value: 800,
-            clue: "Because Moses said he was slow of speech, the Lord appointed this brother to speak to the people for him.",
-            answer: "Who is Aaron?",
-            reference: "Exodus 4:14",
-            note: "Aaron the Levite could speak well, and the Lord said he would be Moses' mouth."
+            clue: "When Israel cried to the Lord, He raised up this first deliverer, the son of Kenaz and Caleb's younger brother.",
+            answer: "Who is Othniel?",
+            reference: "Judges 3:9",
+            note: "The Lord raised him up after Israel cried out, and he delivered them."
           },
           {
             value: 1000,
-            clue: "The high priest wore this square breastpiece holding twelve stones, one for each tribe of Israel.",
-            answer: "What is the breastpiece of judgment?",
-            reference: "Exodus 28:15",
-            note: "Each stone was engraved like a signet with the name of one of the twelve tribes."
+            clue: "After Ehud, this son of Anath struck down six hundred Philistines with an oxgoad, and he also delivered Israel.",
+            answer: "Who is Shamgar?",
+            reference: "Judges 3:31",
+            note: "The text places him after Ehud and says that he also delivered Israel."
           }
         ]
       },
       {
-        name: "Judges and Kings",
+        name: "Judah's Kings",
         clues: [
           {
             value: 200,
-            clue: "The Spirit of the Lord rushed upon this Nazirite, and he tore a young lion apart with his bare hands.",
-            answer: "Who is Samson?",
-            reference: "Judges 14:6",
-            note: "Samson told neither his father nor his mother what he had done."
+            clue: "This son of Solomon went to Shechem to be made king, and he forsook the counsel of the old men.",
+            answer: "Who is Rehoboam?",
+            reference: "1 Kings 12:8",
+            note: "1 Kings 12:1 names Rehoboam at Shechem, and 1 Kings 12:8 says he consulted the young men instead."
           },
           {
             value: 400,
-            clue: "This left-handed judge of Israel hid a two-edged sword and delivered the people from Eglon king of Moab.",
-            answer: "Who is Ehud?",
-            reference: "Judges 3:15",
-            note: "The Lord raised up Ehud the son of Gera as a deliverer for Israel."
+            clue: "This king of Judah was sick unto death, and the Lord said He would add fifteen years to his life.",
+            answer: "Who is Hezekiah?",
+            reference: "2 Kings 20:6",
+            note: "2 Kings 20:11 adds that the shadow went ten degrees backward on the dial of Ahaz."
           },
           {
             value: 600,
-            clue: "The boy Samuel was lying down in the temple when the Lord called him, while he was serving under this priest.",
-            answer: "Who is Eli?",
-            reference: "1 Samuel 3:1",
-            note: "Samuel ran to Eli, thinking Eli had called, until Eli realized the Lord was calling the boy."
+            clue: "Hilkiah the high priest found the Book of the Law in the house of the Lord during the reign of this king, who began to reign at eight years old.",
+            answer: "Who is Josiah?",
+            reference: "2 Kings 22:8",
+            note: "2 Kings 22:1 says Josiah was eight years old when he began to reign."
           },
           {
             value: 800,
-            clue: "David slung a stone that sank into the forehead of this Philistine champion, and the giant fell on his face.",
-            answer: "Who is Goliath?",
-            reference: "1 Samuel 17:49",
-            note: "David prevailed over the Philistine with a sling and a stone and struck him down."
+            clue: "When Moab and Ammon came against this king of Judah, he appointed singers to go out before the army and praise the Lord.",
+            answer: "Who is Jehoshaphat?",
+            reference: "2 Chronicles 20:21",
+            note: "2 Chronicles 20:1 names the king whom Moab and Ammon came against."
           },
           {
             value: 1000,
-            clue: "When the Lord offered to give Solomon whatever he asked, the king requested this so he could govern God's people.",
-            answer: "What is an understanding mind?",
-            reference: "1 Kings 3:9",
-            note: "It pleased the Lord that Solomon asked for wisdom to discern between good and evil."
+            clue: "This king became angry while holding a censer, and leprosy broke out on his forehead in the house of the Lord.",
+            answer: "Who is Uzziah?",
+            reference: "2 Chronicles 26:19",
+            note: "2 Chronicles 26:16 says his heart was lifted up, and he went into the temple to burn incense."
           }
         ]
       },
       {
-        name: "Life of Jesus",
+        name: "Ezra and Nehemiah",
         clues: [
           {
             value: 200,
-            clue: "Joseph went from Nazareth to this city of David, where Mary gave birth to her firstborn son.",
-            answer: "Where is Bethlehem?",
-            reference: "Luke 2:4",
-            note: "Jesus was laid in a manger because there was no place for them in the inn."
+            clue: "This ready scribe prepared his heart to seek the Law of the Lord, and to do it, and to teach statutes and judgments in Israel.",
+            answer: "Who is Ezra?",
+            reference: "Ezra 7:10",
+            note: "Ezra 7:6 calls him a ready scribe in the Law of Moses."
           },
           {
             value: 400,
-            clue: "Jesus came from Galilee to the Jordan to be baptized by this prophet.",
-            answer: "Who is John the Baptist?",
-            reference: "Matthew 3:13",
-            note: "John would have prevented Him, saying he needed to be baptized by Jesus."
+            clue: "This cupbearer asked the king to send him to Judah, to the city of his fathers' graves, so that he might rebuild it.",
+            answer: "Who is Nehemiah?",
+            reference: "Nehemiah 2:5",
+            note: "Nehemiah 1:11 says, \"For I was the king's cupbearer.\""
           },
           {
             value: 600,
-            clue: "At a wedding in Cana of Galilee, Jesus turned water into this, His first sign.",
-            answer: "What is wine?",
-            reference: "John 2:9",
-            note: "The master of the feast tasted the water now become wine and did not know where it came from."
+            clue: "Nehemiah was in the palace of this city when Hanani reported that Jerusalem's wall was broken down.",
+            answer: "Where is Shushan?",
+            reference: "Nehemiah 1:1",
+            note: "Nehemiah 1:2 names Hanani, and Nehemiah 1:3 records the report about the wall. Some translations call the city Susa."
           },
           {
             value: 800,
-            clue: "Jesus fed about five thousand men using five loaves and this many fish.",
-            answer: "What is two?",
-            reference: "Matthew 14:17",
-            note: "The disciples said they had only five loaves and two fish, and all ate and were satisfied."
+            clue: "When this Horonite heard that a man had come to seek the welfare of Israel, it grieved him exceedingly, and later he mocked the Jews who were building the wall.",
+            answer: "Who is Sanballat?",
+            reference: "Nehemiah 2:10",
+            note: "Nehemiah 4:1 says Sanballat was angry and mocked the Jews when they built the wall."
           },
           {
             value: 1000,
-            clue: "Jesus called this brother of Mary and Martha out of the tomb after he had been dead four days.",
-            answer: "Who is Lazarus?",
-            reference: "John 11:43",
-            note: "Jesus cried with a loud voice, \"Lazarus, come out,\" and the man who had died came out."
+            clue: "In the month of Nisan, in the twentieth year of this king, Nehemiah took up the wine and gave it to the king.",
+            answer: "Who is Artaxerxes?",
+            reference: "Nehemiah 2:1",
+            note: "Nehemiah had not been sad in the king's presence before that day."
           }
         ]
       },
       {
-        name: "Parables",
+        name: "Covenant Signs",
         clues: [
           {
             value: 200,
-            clue: "In this parable, a traveler is beaten and left half dead, and a man from Samaria binds his wounds.",
-            answer: "What is the parable of the Good Samaritan?",
-            reference: "Luke 10:33",
-            note: "A Samaritan had compassion, poured oil and wine on the wounds, and took the man to an inn."
+            clue: "God told Abraham that every male among them should be circumcised, and this would be a token of the covenant between them.",
+            answer: "What is circumcision?",
+            reference: "Genesis 17:11",
+            note: "Genesis 17:10 says every man child among them shall be circumcised."
           },
           {
             value: 400,
-            clue: "In the parable of the sower, seed that fell on this kind of ground produced grain, some a hundredfold.",
-            answer: "What is good soil?",
-            reference: "Matthew 13:8",
-            note: "Other seeds fell on the path, rocky ground, and among thorns, but this soil yielded a crop."
+            clue: "The Lord told Moses that Israel must keep His Sabbaths, for this is a sign between Him and them throughout their generations.",
+            answer: "What is the Sabbath?",
+            reference: "Exodus 31:13",
+            note: "Exodus 31:16 calls the Sabbath a perpetual covenant."
           },
           {
             value: 600,
-            clue: "A father ran, embraced, and kissed this younger son who had wasted his inheritance in reckless living.",
-            answer: "Who is the prodigal son?",
-            reference: "Luke 15:20",
-            note: "While the son was still a long way off, his father saw him and felt compassion."
+            clue: "Moses sprinkled blood on the people and said, \"Behold the blood of\" this, which the Lord had made with them concerning all these words.",
+            answer: "What is the covenant?",
+            reference: "Exodus 24:8",
+            note: "Moses had already read the book of the covenant in the hearing of the people."
           },
           {
             value: 800,
-            clue: "Ten virgins took lamps to meet the bridegroom; this many were wise and took flasks of oil.",
-            answer: "What is five?",
-            reference: "Matthew 25:2",
-            note: "Five were foolish and took no oil with them, while five wise virgins took flasks of oil."
+            clue: "The Lord declared that the days were coming when He would make this with the house of Israel and with the house of Judah, not like the covenant made when He brought them out of Egypt.",
+            answer: "What is a new covenant?",
+            reference: "Jeremiah 31:31",
+            note: "Jeremiah 31:33 says the Lord would put His law in their inward parts and write it on their hearts."
           },
           {
             value: 1000,
-            clue: "A merchant seeking fine pearls found one pearl of great value and sold all he had to buy it. Jesus said the kingdom of heaven is like this.",
-            answer: "What is the parable of the pearl of great value?",
-            reference: "Matthew 13:45",
-            note: "The merchant sold everything he owned in order to buy that one pearl."
+            clue: "This king of Salem brought forth bread and wine, and he was the priest of the most high God.",
+            answer: "Who is Melchizedek?",
+            reference: "Genesis 14:18",
+            note: "Genesis 14:19 says he blessed Abram of the most high God, possessor of heaven and earth."
           }
         ]
       },
       {
-        name: "The Early Church",
+        name: "Kingdom Parables",
         clues: [
           {
             value: 200,
-            clue: "When this feast day arrived, the disciples were together and were filled with the Holy Spirit.",
-            answer: "What is Pentecost?",
-            reference: "Acts 2:1",
-            note: "A sound like a mighty rushing wind filled the house, and divided tongues as of fire appeared."
+            clue: "Jesus asked what man, having a hundred sheep, would not leave the ninety-nine and go after the lost one until he finds it.",
+            answer: "What is the parable of the lost sheep?",
+            reference: "Luke 15:4",
+            note: "Luke 15:5 says that when he finds it, he lays it on his shoulders, rejoicing."
           },
           {
             value: 400,
-            clue: "This disciple denied knowing Jesus three times, and immediately the rooster crowed.",
-            answer: "Who is Peter?",
-            reference: "Luke 22:61",
-            note: "The Lord turned and looked at Peter, and Peter remembered the word the Lord had spoken."
+            clue: "A man going on a journey entrusted five talents, two talents, and one talent to his servants, each according to his ability.",
+            answer: "What is the parable of the talents?",
+            reference: "Matthew 25:15",
+            note: "Matthew 25:14 says the man called his own servants and delivered unto them his goods."
           },
           {
             value: 600,
-            clue: "Saul was approaching this city when a light from heaven flashed around him, and he heard the Lord speak.",
-            answer: "Where is Damascus?",
-            reference: "Acts 9:3",
-            note: "Saul fell to the ground and heard a voice saying, \"Saul, Saul, why are you persecuting me?\""
+            clue: "A king forgave a servant a huge debt, but that servant seized a fellow servant who owed him a small sum.",
+            answer: "What is the parable of the unforgiving servant?",
+            reference: "Matthew 18:23",
+            note: "Matthew 18:24 names the first debt as ten thousand talents, and Matthew 18:28 names the second as a hundred pence."
           },
           {
             value: 800,
-            clue: "This seller of purple goods from Thyatira was listening, and the Lord opened her heart to pay attention to Paul.",
-            answer: "Who is Lydia?",
-            reference: "Acts 16:14",
-            note: "She was baptized, and her household, and she urged Paul and his companions to stay at her home."
+            clue: "A householder hired laborers at different hours, and those hired about the eleventh hour each received a denarius.",
+            answer: "What is the parable of the laborers in the vineyard?",
+            reference: "Matthew 20:1",
+            note: "Matthew 20:9 says that when they came that were hired about the eleventh hour, they received every man a penny."
           },
           {
             value: 1000,
-            clue: "Paul and Silas were praying and singing hymns in prison in this city when an earthquake opened the doors.",
-            answer: "Where is Philippi?",
-            reference: "Acts 16:26",
-            note: "The jailer was about to kill himself, but Paul cried out that all the prisoners were still there."
+            clue: "Two men went up into the temple to pray, one a Pharisee and the other a tax collector, and the tax collector would not even lift up his eyes.",
+            answer: "What is the parable of the Pharisee and the tax collector?",
+            reference: "Luke 18:10",
+            note: "Luke 18:13 says the tax collector stood afar off and said, \"God be merciful to me a sinner.\""
           }
         ]
       }
     ],
     round2: [
       {
-        name: "Prophets",
+        name: "Missionary Journeys",
         clues: [
           {
             value: 400,
-            clue: "The Lord appointed a great fish to swallow this prophet, who was in its belly three days and three nights.",
-            answer: "Who is Jonah?",
-            reference: "Jonah 1:17",
-            note: "Jonah had fled from the presence of the Lord instead of going to Nineveh."
+            clue: "Barnabas found Saul and brought him to this city, and there the disciples were first called Christians.",
+            answer: "Where is Antioch?",
+            reference: "Acts 11:26",
+            note: "Acts 11:25 says Barnabas departed to Tarsus to seek Saul."
           },
           {
             value: 800,
-            clue: "This prophet gathered Israel and the prophets of Baal on Mount Carmel, and the fire of the Lord fell.",
-            answer: "Who is Elijah?",
-            reference: "1 Kings 18:38",
-            note: "The fire consumed the burnt offering, the wood, the stones, the dust, and the water in the trench."
+            clue: "Paul stood in the midst of Mars Hill, also called the Areopagus, in this city, and he spoke to its men.",
+            answer: "Where is Athens?",
+            reference: "Acts 17:22",
+            note: "Acts 17:19 says they brought him to the Areopagus and asked about his new doctrine."
           },
           {
             value: 1200,
-            clue: "The Lord told this prophet to take Gomer as a wife, as a living picture of Israel's unfaithfulness.",
-            answer: "Who is Hosea?",
-            reference: "Hosea 1:2",
-            note: "The land was committing great whoredom by forsaking the Lord."
+            clue: "Demetrius, a silversmith, made silver shrines for Diana, and he stirred up no small stir among the craftsmen of this city.",
+            answer: "Where is Ephesus?",
+            reference: "Acts 19:24",
+            note: "Acts 19:28 records the cry, \"Great is Diana of the Ephesians.\""
           },
           {
             value: 1600,
-            clue: "The Lord set this prophet in a valley full of dry bones and told him to prophesy over them.",
-            answer: "Who is Ezekiel?",
-            reference: "Ezekiel 37:1",
-            note: "Breath entered the bones, they lived, and they stood on their feet, an exceedingly great army."
+            clue: "After they escaped the shipwreck, they learned the name of this island, and the people there showed unusual kindness.",
+            answer: "Where is Malta?",
+            reference: "Acts 28:1",
+            note: "The KJV calls the island Melita. Acts 28:2 says the people showed no little kindness and received them all."
           },
           {
             value: 2000,
-            clue: "This prophet was lowered into a cistern with ropes, sank in the mud, and was later pulled out by Ebed-melech.",
-            answer: "Who is Jeremiah?",
-            reference: "Jeremiah 38:6",
-            note: "Ebed-melech the Ethiopian took men and lifted Jeremiah out of the cistern with rags and ropes."
+            clue: "In Troas, this young man sat in a window, sank into a deep sleep as Paul preached until midnight, and fell from the third loft.",
+            answer: "Who is Eutychus?",
+            reference: "Acts 20:9",
+            note: "Acts 20:7 says Paul continued his speech until midnight, ready to depart on the morrow."
           }
         ]
       },
       {
-        name: "Psalms and Wisdom",
+        name: "Pauline Teaching",
         clues: [
           {
             value: 400,
-            clue: "This psalm of David opens with the words, \"The Lord is my shepherd; I shall not want.\"",
-            answer: "What is Psalm 23?",
-            reference: "Psalm 23:1",
-            note: "The psalm continues with green pastures, still waters, and the valley of the shadow of death."
+            clue: "Paul wrote to this dearly beloved son, wishing him grace, mercy, and peace from God the Father and Christ Jesus.",
+            answer: "Who is Timothy?",
+            reference: "2 Timothy 1:2",
+            note: "The greeting names Timothy as Paul's dearly beloved son."
           },
           {
             value: 800,
-            clue: "Proverbs says the fear of the Lord is the beginning of this.",
-            answer: "What is knowledge?",
-            reference: "Proverbs 1:7",
-            note: "The same verse says fools despise wisdom and instruction."
+            clue: "Paul told believers to take this, and the sword of the Spirit, which is the word of God.",
+            answer: "What is the helmet of salvation?",
+            reference: "Ephesians 6:17",
+            note: "The verse pairs the helmet with the sword of the Spirit."
           },
           {
             value: 1200,
-            clue: "The opening verse of Proverbs names this son of David, king of Israel, as the source of these sayings.",
-            answer: "Who is Solomon?",
-            reference: "Proverbs 1:1",
-            note: "The proverbs were given to know wisdom and instruction and to understand words of insight."
+            clue: "Paul called this brother, companion in labor, and fellow soldier the Philippians' messenger, and he sent him back to them.",
+            answer: "Who is Epaphroditus?",
+            reference: "Philippians 2:25",
+            note: "Philippians 4:18 says Paul had received from Epaphroditus the things the church sent."
           },
           {
             value: 1600,
-            clue: "Job's three friends who came to show sympathy were Eliphaz the Temanite, Bildad the Shuhite, and this Naamathite.",
-            answer: "Who is Zophar?",
-            reference: "Job 2:11",
-            note: "The three friends sat with Job on the ground seven days and seven nights without speaking."
-          },
-          {
-            value: 2000,
-            clue: "The Preacher writes that for everything there is a season, and a time for every matter under this.",
-            answer: "What is heaven?",
-            reference: "Ecclesiastes 3:1",
-            note: "The chapter then lists times to be born and die, plant and pluck up, weep and laugh."
-          }
-        ]
-      },
-      {
-        name: "Signs and Wonders",
-        clues: [
-          {
-            value: 400,
-            clue: "In the fourth watch of the night, Jesus came to the disciples, walking on this.",
-            answer: "What is the sea?",
-            reference: "Matthew 14:25",
-            note: "The boat was a long distance from the land, beaten by the waves, for the wind was against them."
-          },
-          {
-            value: 800,
-            clue: "Jesus anointed a man born blind with mud and told him to wash in this pool, and he came back seeing.",
-            answer: "What is Siloam?",
-            reference: "John 9:7",
-            note: "The name Siloam means Sent, and the man went, washed, and returned seeing."
-          },
-          {
-            value: 1200,
-            clue: "At the pool called Bethesda, Jesus healed a man who had been an invalid for this many years.",
-            answer: "What is thirty-eight?",
-            reference: "John 5:5",
-            note: "Jesus said to him, \"Get up, take up your bed, and walk,\" and at once the man was healed."
-          },
-          {
-            value: 1600,
-            clue: "Jesus took a synagogue ruler's daughter by the hand and said, \"Talitha cumi,\" and she arose. This ruler had begged Jesus to come.",
-            answer: "Who is Jairus?",
-            reference: "Mark 5:22",
-            note: "Jairus fell at Jesus' feet and implored Him to lay hands on his little daughter."
-          },
-          {
-            value: 2000,
-            clue: "When Jesus was arrested, Simon Peter cut off the right ear of this servant of the high priest.",
-            answer: "Who is Malchus?",
-            reference: "John 18:10",
-            note: "Jesus told Peter to put the sword into its sheath, and Luke records that Jesus touched the ear and healed him."
-          }
-        ]
-      },
-      {
-        name: "Letters of Paul",
-        clues: [
-          {
-            value: 400,
-            clue: "Paul wrote that faith, hope, and this abide, and the greatest of these is this.",
-            answer: "What is love?",
-            reference: "1 Corinthians 13:13",
-            note: "Paul had just described love as patient and kind, not envious or boastful."
-          },
-          {
-            value: 800,
-            clue: "Paul lists love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control as this.",
-            answer: "What is the fruit of the Spirit?",
-            reference: "Galatians 5:22",
-            note: "Against such things there is no law."
-          },
-          {
-            value: 1200,
-            clue: "Paul told the Philippians, \"I can do all things through him who strengthens me.\" The letter presents this One as the source of that strength.",
-            answer: "Who is Christ?",
-            reference: "Philippians 4:13",
-            note: "Paul had learned to be content in plenty and in hunger, in abundance and in need."
-          },
-          {
-            value: 1600,
-            clue: "Paul wrote this short letter appealing for Onesimus, a slave who had become useful to him in prison.",
-            answer: "What is Philemon?",
+            clue: "Paul wrote to Philemon on behalf of this son, whom he had begotten in his bonds.",
+            answer: "Who is Onesimus?",
             reference: "Philemon 1:10",
-            note: "Paul appealed to Philemon to receive Onesimus no longer as a slave but as a beloved brother."
+            note: "Paul appealed for Onesimus, who had become useful to him in prison."
           },
           {
             value: 2000,
-            clue: "Paul writes that all have sinned and fall short of this of God.",
-            answer: "What is the glory of God?",
-            reference: "Romans 3:23",
-            note: "The next verse says sinners are justified by His grace as a gift through the redemption in Christ Jesus."
+            clue: "Paul told the Ephesians that this beloved brother and faithful minister in the Lord would make known all his affairs.",
+            answer: "Who is Tychicus?",
+            reference: "Ephesians 6:21",
+            note: "Colossians 4:7 also calls Tychicus a beloved brother and a faithful minister."
           }
         ]
       },
       {
-        name: "Women of Scripture",
+        name: "General Epistles",
         clues: [
           {
             value: 400,
-            clue: "This wife of Abraham laughed to herself when she heard she would bear a son in her old age.",
-            answer: "Who is Sarah?",
-            reference: "Genesis 18:12",
-            note: "The Lord asked why Sarah laughed, and later she bore Isaac at the appointed time."
+            clue: "This letter tells scattered believers to be doers of the word, and not hearers only.",
+            answer: "What is James?",
+            reference: "James 1:22",
+            note: "James 1:1 addresses the twelve tribes which are scattered abroad."
           },
           {
             value: 800,
-            clue: "This Moabite woman told Naomi, \"Where you go I will go, and where you lodge I will lodge.\"",
-            answer: "Who is Ruth?",
-            reference: "Ruth 1:16",
-            note: "Ruth also said, \"Your people shall be my people, and your God my God.\""
+            clue: "Peter blessed God, who caused believers to be born again to this through the resurrection of Jesus Christ from the dead.",
+            answer: "What is a living hope?",
+            reference: "1 Peter 1:3",
+            note: "The KJV reads lively hope. The WEB reads living hope."
           },
           {
             value: 1200,
-            clue: "This prophetess judged Israel and used to sit under a palm between Ramah and Bethel.",
-            answer: "Who is Deborah?",
-            reference: "Judges 4:5",
-            note: "The people of Israel came up to her for judgment, and she summoned Barak to fight Sisera."
+            clue: "This servant of Jesus Christ, and brother of James, exhorted readers to contend earnestly for the faith once delivered to the saints.",
+            answer: "Who is Jude?",
+            reference: "Jude 1:3",
+            note: "Jude 1:1 identifies the writer as Jude, the servant of Jesus Christ and brother of James."
           },
           {
             value: 1600,
-            clue: "This queen told Mordecai she would go to the king uninvited, saying, \"If I perish, I perish.\"",
-            answer: "Who is Esther?",
-            reference: "Esther 4:16",
-            note: "She asked the Jews in Susa to fast for her for three days, night and day."
+            clue: "This letter declares that God is light, and in Him is no darkness at all.",
+            answer: "What is 1 John?",
+            reference: "1 John 1:5",
+            note: "The writer says this is the message heard from Him and declared to the readers."
           },
           {
             value: 2000,
-            clue: "This prophetess, the daughter of Phanuel of the tribe of Asher, spoke of the child Jesus to all who were waiting for redemption.",
-            answer: "Who is Anna?",
-            reference: "Luke 2:36",
-            note: "She was advanced in years and did not depart from the temple, worshiping with fasting and prayer."
+            clue: "This man loved to have the preeminence among the church, and he did not receive the elder.",
+            answer: "Who is Diotrephes?",
+            reference: "3 John 1:9",
+            note: "The elder wrote that Diotrephes would not receive them."
           }
         ]
       },
       {
-        name: "Revelation",
+        name: "Wisdom Literature",
         clues: [
           {
             value: 400,
-            clue: "John was on this island on account of the word of God and the testimony of Jesus when he received the Revelation.",
-            answer: "Where is Patmos?",
-            reference: "Revelation 1:9",
-            note: "John was in the Spirit on the Lord's day and heard a loud voice like a trumpet."
+            clue: "The Preacher says, \"Vanity of vanities,\" and he adds that all is this.",
+            answer: "What is vanity?",
+            reference: "Ecclesiastes 1:2",
+            note: "Ecclesiastes 1:1 identifies the Preacher as the son of David, king in Jerusalem."
           },
           {
             value: 800,
-            clue: "The risen Christ told the church in this city to be faithful unto death and He would give the crown of life.",
-            answer: "Where is Smyrna?",
-            reference: "Revelation 2:10",
-            note: "The letter also says not to fear what they were about to suffer."
+            clue: "There was a man in the land of Uz, and this man was perfect and upright, one who feared God and turned away from evil.",
+            answer: "Who is Job?",
+            reference: "Job 1:1",
+            note: "The opening verse names the land of Uz and describes the man as perfect and upright."
           },
           {
             value: 1200,
-            clue: "In the new heaven and new earth, God will wipe away every tear, and this will be no more.",
-            answer: "What is death?",
-            reference: "Revelation 21:4",
-            note: "Neither shall there be mourning, nor crying, nor pain anymore, for the former things have passed away."
+            clue: "The fear of the Lord is the beginning of this, and the knowledge of the Holy One is understanding.",
+            answer: "What is wisdom?",
+            reference: "Proverbs 9:10",
+            note: "The verse joins the fear of the Lord with knowledge of the Holy One."
           },
           {
             value: 1600,
-            clue: "The Lamb who was slain is worthy to take this sealed document and to open its seals.",
-            answer: "What is the scroll?",
-            reference: "Revelation 5:9",
-            note: "The living creatures and elders sang a new song because the Lamb was slain and ransomed people for God."
+            clue: "This chapter opens with the words of this son of Jakeh, who spoke to Ithiel and Ucal.",
+            answer: "Who is Agur?",
+            reference: "Proverbs 30:1",
+            note: "The verse says the man spoke to Ithiel, even to Ithiel and Ucal."
           },
           {
             value: 2000,
-            clue: "The wall of the new Jerusalem had twelve foundations, and on them were the twelve names of the twelve apostles of this One.",
-            answer: "Who is the Lamb?",
-            reference: "Revelation 21:14",
-            note: "The city also had twelve gates, and at the gates twelve angels, with names of the twelve tribes of Israel."
+            clue: "The wrath of this son of Barachel the Buzite was kindled against Job, because Job justified himself rather than God.",
+            answer: "Who is Elihu?",
+            reference: "Job 32:2",
+            note: "Elihu was of the kindred of Ram, and his anger burned because Job justified himself rather than God."
+          }
+        ]
+      },
+      {
+        name: "Gospel Encounters",
+        clues: [
+          {
+            value: 400,
+            clue: "Jesus, being wearied with His journey, sat on this well, and a woman of Samaria came to draw water.",
+            answer: "What is Jacob's well?",
+            reference: "John 4:6",
+            note: "John 4:5 places the well near Sychar, by the ground Jacob gave to Joseph."
+          },
+          {
+            value: 800,
+            clue: "This chief tax collector was rich, and he climbed a sycamore tree to see Jesus, for he was little of stature.",
+            answer: "Who is Zacchaeus?",
+            reference: "Luke 19:2-4",
+            note: "Luke 19:3 says he could not see Jesus for the crowd, because he was little of stature. Luke 19:4 says he climbed a sycamore tree."
+          },
+          {
+            value: 1200,
+            clue: "This Pharisee, a ruler of the Jews, came to Jesus by night.",
+            answer: "Who is Nicodemus?",
+            reference: "John 3:1",
+            note: "John 3:2 says he came by night and called Jesus a teacher come from God."
+          },
+          {
+            value: 1600,
+            clue: "As Jesus went out of Jericho, this blind beggar, the son of Timaeus, sat by the highway begging.",
+            answer: "Who is Bartimaeus?",
+            reference: "Mark 10:46",
+            note: "Mark 10:47 says he began to cry out, \"Jesus, thou Son of David, have mercy on me.\""
+          },
+          {
+            value: 2000,
+            clue: "Certain women who had been healed traveled with Jesus, including this woman called Magdalene, out of whom went seven demons.",
+            answer: "Who is Mary Magdalene?",
+            reference: "Luke 8:2",
+            note: "Luke 8:3 also names Joanna the wife of Chuza, and Susanna, among those who ministered to Him."
+          }
+        ]
+      },
+      {
+        name: "Sacred Places",
+        clues: [
+          {
+            value: 400,
+            clue: "Elkanah went up yearly from his city to worship and sacrifice to the Lord of hosts in this place, where Hophni and Phinehas were priests.",
+            answer: "Where is Shiloh?",
+            reference: "1 Samuel 1:3",
+            note: "The two sons of Eli, Hophni and Phinehas, were priests of the Lord there."
+          },
+          {
+            value: 800,
+            clue: "The Lord told Joshua that He had given this city, its king, and its mighty men of valor into Joshua's hand.",
+            answer: "Where is Jericho?",
+            reference: "Joshua 6:2",
+            note: "Joshua 6:1 says Jericho was shut up because of the children of Israel."
+          },
+          {
+            value: 1200,
+            clue: "David took this stronghold, and it is the city of David.",
+            answer: "Where is Zion?",
+            reference: "2 Samuel 5:7",
+            note: "The verse says David took the stronghold of Zion, the same is the city of David."
+          },
+          {
+            value: 1600,
+            clue: "After his dream of a ladder, Jacob called the name of this place, but the name of the city was Luz at the first.",
+            answer: "Where is Bethel?",
+            reference: "Genesis 28:19",
+            note: "Genesis 28:16 says Jacob awoke and said, \"Surely the Lord is in this place, and I knew it not.\""
+          },
+          {
+            value: 2000,
+            clue: "Jeroboam set one golden calf in Bethel, and he put the other in this northern city.",
+            answer: "Where is Dan?",
+            reference: "1 Kings 12:29",
+            note: "1 Kings 12:28 says the king made two calves of gold after taking counsel."
           }
         ]
       }
     ],
     final: {
-      category: "Resurrection Appearances",
-      clue: "That same day, two disciples were walking to this village about seven miles from Jerusalem when the risen Jesus drew near and went with them.",
-      answer: "Where is Emmaus?",
-      reference: "Luke 24:13",
-      note: "Their eyes were kept from recognizing Him until He took bread, blessed it, broke it, and gave it to them."
+      category: "A Desert Road",
+      clue: "An angel told Philip to go toward the south, to the road that goes down from Jerusalem to Gaza. Philip met this Ethiopian court official, who was reading Isaiah in his chariot.",
+      answer: "Who is the Ethiopian eunuch?",
+      reference: "Acts 8:27",
+      note: "Acts 8:26 names the Gaza road, and Acts 8:28 says the official was returning and reading Isaiah the prophet."
     }
   };
 
